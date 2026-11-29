@@ -1657,7 +1657,7 @@ function refreshSyncBadges() {
 // Показывается один раз на каждом устройстве: отметка хранится локально и в облако не уходит.
 // Для нового сюрприза достаточно поменять id и картинку.
 
-const SURPRISE = { id: 'cat-queen-2026-11', img: 'images/surprise-cat.jpg', alt: 'Доброе утро, Королева Кошек! И подружка-кошка' };
+const SURPRISE = { id: 'cat-hearts-2026-11', img: 'images/surprise-hearts.jpg', alt: 'Доброе утро и хорошего выходного!' };
 
 function showSurprise() {
   if (LS.get('surprise.' + SURPRISE.id, false)) return;
